@@ -193,7 +193,7 @@ knowledge-base information.
 - `docs/ARCHITECTURE.md` — technical design and production limitations
 - `docs/TEST_EVIDENCE.md` — evidence interpretation and caveats
 - `docs/REFLECTION.md` — project reflection
-- `screenshots/` — cropped test outputs, after upload
+- `Screenshots/` — cropped test outputs, after upload
 
 ## Test Evidence
 
