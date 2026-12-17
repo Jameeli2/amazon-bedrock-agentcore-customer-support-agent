@@ -199,27 +199,69 @@ knowledge-base information.
 
 The screenshots below show test responses from the Udacity AWS lab. The published portfolio code uses environment variables and has not been independently redeployed with those changes. Backend orders and refunds are simulated.
 
+## 📸 Test Evidence
+
+The screenshots below demonstrate the AI customer support agent's functionality in the Udacity AWS environment.
+
+### 🚀 Successful AgentCore Deployment
+
+![AgentCore Deployment](Screenshots/01-successful-agentcore-deployment.png.png)
+
 ### 📦 Order Tracking
-![Order Tracking](Screenshots/01-order-tracking.png)
+
+![Order Tracking](Screenshots/01-order-tracking.png.png)
 
 ### 💳 Refund Processing
-![Refund Processing](Screenshots/02-refund-processing.png)
+
+![Refund Processing](Screenshots/02-refund-processing.png.png)
 
 ### 📚 Knowledge Base RAG
-![Knowledge Base RAG](Screenshots/03-knowledge-base-rag.png)
+
+![Knowledge Base RAG](Screenshots/03-knowledge-base-rag.png.png)
 
 ### 🧠 Cross-Session Memory
-![Memory Session A](Screenshots/04a-memory-session-a.png)
 
-![Memory Session B](Screenshots/04b-memory-session-b-recall.png)
+**Session A: Customer Introduction**
 
-### 🧮 Loyalty Discount
-![Loyalty Fallback](Screenshots/05-loyalty-fallback.png)
+![Memory Session A](Screenshots/04a-memory-session-a.png.png)
 
-![Full Calculation](Screenshots/05a-loyalty-full-calculation.png)
+**Session B: Customer Preference Recall**
+
+![Memory Session B](Screenshots/04b-memory-session-b-recall.png.png)
+
+### 🧮 Loyalty Discount Calculation
+
+**Full calculation output**
+
+![Loyalty Calculation](Screenshots/05-loyalty-discount.png.png)
+
+**Tier-only fallback**
+
+![Loyalty Fallback](Screenshots/05a-loyalty-code-interpreter-success.png.png)
+
+The fallback applies the Gold tier's 10% discount without redeeming loyalty points when Code Interpreter output cannot be parsed.
 
 ### 🌐 Browser Tool
-![Browser Tool](Screenshots/06-browser-tool.png)
+
+![Browser Tool](Screenshots/06-browser-tool.png.png)
+
+### 🔗 MCP Gateway Integration
+
+**Gateway Targets**
+
+![Gateway Targets](Screenshots/07a-gateway-target-types.png.png)
+
+**API Gateway Order Tracking**
+
+![API Gateway](Screenshots/07b-api-gateway-order-result.png.png)
+
+**Lambda Refund Processing**
+
+![Lambda Refund](Screenshots/07c-lambda-refund-result.png.png)
+
+**Gateway Tool Execution Logs**
+
+![Gateway Logs](Screenshots/07d-gateway-tool-traces.png.png)
 
 ---
 
