@@ -1,0 +1,37 @@
+[
+  {
+    "name": "initiate_refund",
+    "description": "Simulate initiating a refund for a demo customer order. No real payment is reversed.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "reason": {"type": "string", "description": "Reason for the refund"},
+        "amount": {"type": "number", "minimum": 0, "description": "Demo refund amount in USD; optional"},
+        "order_id": {"type": "string", "description": "Demo order ID to refund"}
+      },
+      "required": ["order_id", "reason"]
+    }
+  },
+  {
+    "name": "check_refund_status",
+    "description": "Return a simulated refund status; no persistent refund database is used.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "refund_id": {"type": "string", "description": "Demo refund ID to check"}
+      },
+      "required": ["refund_id"]
+    }
+  },
+  {
+    "name": "get_return_label",
+    "description": "Generate a nonfunctional demonstration return-label reference, not a real shipping label.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "order_id": {"type": "string", "description": "Demo order ID requiring a label"}
+      },
+      "required": ["order_id"]
+    }
+  }
+]

@@ -1,0 +1,42 @@
+# Python caches and build artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments and local tools
+.venv/
+venv/
+env/
+.python-version
+
+# Local secrets and runtime configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+.aws/
+.bedrock_agentcore.yaml
+
+# Local logs, generated outputs and editors
+*.log
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# AWS deployment artifacts
+.agentcore/
+.bedrock_agentcore/
+cdk.out/
