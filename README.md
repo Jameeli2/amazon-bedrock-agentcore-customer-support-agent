@@ -193,37 +193,37 @@ knowledge-base information.
 - `docs/ARCHITECTURE.md` — technical design and production limitations
 - `docs/TEST_EVIDENCE.md` — evidence interpretation and caveats
 - `docs/REFLECTION.md` — project reflection
-- `docs/screenshots/` — cropped test outputs, after upload
+- `screenshots/` — cropped test outputs, after upload
 
 ## Test Evidence
 
 The screenshots below show test responses from the Udacity AWS lab. The published portfolio code uses environment variables and has not been independently redeployed with those changes. Backend orders and refunds are simulated.
 
 ### Order tracking
-![Order tracking output](docs/screenshots/01-order-tracking.png)
+![Order tracking output](screenshots/01-order-tracking.png)
 
 ### Refund processing (simulation)
-![Refund processing output](docs/screenshots/02-refund-processing.png)
+![Refund processing output](screenshots/02-refund-processing.png)
 
 ### Knowledge Base retrieval
-![Platinum tier retrieval](docs/screenshots/03-knowledge-base-rag.png)
+![Platinum tier retrieval](screenshots/03-knowledge-base-rag.png)
 
 ### Cross-session memory
-![Memory introduction](docs/screenshots/04a-memory-session-a.png)
-![Memory recall](docs/screenshots/04b-memory-session-b-recall.png)
+![Memory introduction](screenshots/04a-memory-session-a.png)
+![Memory recall](screenshots/04b-memory-session-b-recall.png)
 
 ### Loyalty discount calculation
 
 **Fallback result:** Code Interpreter output parsing failed in one run; the agent applied the Gold 10% tier discount without redeeming points ($135.00 final total).
 
-![Loyalty fallback](docs/screenshots/05-loyalty-fallback.png)
+![Loyalty fallback](screenshots/05-loyalty-fallback.png)
 
 **Full calculation output:** A separate run returned 4,000 points redeemed, a 10% Gold tier discount, a $99.00 final total, and 349 remaining points. The screenshot alone does not prove successful Code Interpreter execution.
 
-![Full loyalty calculation output](docs/screenshots/05a-loyalty-full-calculation.png)
+![Full loyalty calculation output](screenshots/05a-loyalty-full-calculation.png)
 
 ### Browser
-![Live page title](docs/screenshots/06-browser-tool.png)
+![Live page title](screenshots/06-browser-tool.png)
 
 For test limitations, see [Test Evidence Guide](docs/TEST_EVIDENCE.md).
 
@@ -286,7 +286,7 @@ The project defines six functional test scenarios.
 | 6 | Browser Tool | Live webpage title retrieved |
 
 Test logs and screenshots can be added to
-`docs/screenshots/` as supporting evidence.
+`screenshots/` as supporting evidence.
 
 ---
 
