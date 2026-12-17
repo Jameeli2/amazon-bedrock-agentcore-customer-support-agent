@@ -199,33 +199,27 @@ knowledge-base information.
 
 The screenshots below show test responses from the Udacity AWS lab. The published portfolio code uses environment variables and has not been independently redeployed with those changes. Backend orders and refunds are simulated.
 
-### Order Tracking
-![Order tracking output](Screenshots/01-order-tracking.png)
+### 📦 Order Tracking
+![Order Tracking](Screenshots/01-order-tracking.png)
 
-### Refund Processing (Simulation)
-![Refund processing output](Screenshots/02-refund-processing.png)
+### 💳 Refund Processing
+![Refund Processing](Screenshots/02-refund-processing.png)
 
-### Knowledge Base Retrieval
-![Platinum tier retrieval](Screenshots/03-knowledge-base-rag.png)
+### 📚 Knowledge Base RAG
+![Knowledge Base RAG](Screenshots/03-knowledge-base-rag.png)
 
-### Cross-Session Memory
-![Memory introduction](Screenshots/04a-memory-session-a.png)
+### 🧠 Cross-Session Memory
+![Memory Session A](Screenshots/04a-memory-session-a.png)
 
-![Memory recall](Screenshots/04b-memory-session-b-recall.png)
+![Memory Session B](Screenshots/04b-memory-session-b-recall.png)
 
-### Loyalty Discount Calculation
+### 🧮 Loyalty Discount
+![Loyalty Fallback](Screenshots/05-loyalty-fallback.png)
 
-**Fallback result:** Code Interpreter output parsing failed in one run. The agent applied the Gold 10% tier discount without redeeming points ($135.00 final total).
+![Full Calculation](Screenshots/05a-loyalty-full-calculation.png)
 
-![Loyalty fallback](Screenshots/05-loyalty-fallback.png)
-
-**Full calculation output:** A separate run returned 4,000 points redeemed, a 10% Gold tier discount, a $99.00 final total, and 349 remaining points.
-
-![Full loyalty calculation](Screenshots/05a-loyalty-full-calculation.png)
-
-### Browser Tool
-
-![Browser tool result](Screenshots/06-browser-tool.png).
+### 🌐 Browser Tool
+![Browser Tool](Screenshots/06-browser-tool.png)
 
 ---
 
