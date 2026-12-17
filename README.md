@@ -178,32 +178,54 @@ knowledge-base information.
 
 ---
 
-## 📂 Project Structure
 
-```text
-amazon-bedrock-agentcore-customer-support-agent/
-│
-├── README.md
-├── main.py
-├── pyproject.toml
-├── product_catalog.txt
-├── setup_permissions.py
-├── .gitignore
-├── LICENSE
-│
-├── lambda/
-│   ├── order_tracker.py
-│   ├── refund_processor.py
-│   └── lambda_schema
-│
-└── docs/
-    ├── architecture/
-    └── screenshots/
-```
+## Project Structure
 
-Note: The structure above represents the intended
-portfolio layout. Source files and supporting evidence
-will be added separately.
+- `main.py` — Strands agent and AgentCore runtime entry point
+- `pyproject.toml` — Python dependencies
+- `product_catalog.txt` — educational Knowledge Base data
+- `setup_permissions.py` — scoped IAM policy setup
+- `.env.example` — environment-variable template
+- `.gitignore` — local secrets and generated-file exclusions
+- `lambda/order_tracker.py` — mock order/customer REST Lambda
+- `lambda/refund_processor.py` — simulated refund Lambda
+- `lambda/lambda_schema` — Gateway tool definitions
+- `docs/ARCHITECTURE.md` — technical design and production limitations
+- `docs/TEST_EVIDENCE.md` — evidence interpretation and caveats
+- `docs/REFLECTION.md` — project reflection
+- `docs/screenshots/` — cropped test outputs, after upload
+
+## Test Evidence
+
+The screenshots below show test responses from the Udacity AWS lab. The published portfolio code uses environment variables and has not been independently redeployed with those changes. Backend orders and refunds are simulated.
+
+### Order tracking
+![Order tracking output](docs/screenshots/01-order-tracking.png)
+
+### Refund processing (simulation)
+![Refund processing output](docs/screenshots/02-refund-processing.png)
+
+### Knowledge Base retrieval
+![Platinum tier retrieval](docs/screenshots/03-knowledge-base-rag.png)
+
+### Cross-session memory
+![Memory introduction](docs/screenshots/04a-memory-session-a.png)
+![Memory recall](docs/screenshots/04b-memory-session-b-recall.png)
+
+### Loyalty discount calculation
+
+**Fallback result:** Code Interpreter output parsing failed in one run; the agent applied the Gold 10% tier discount without redeeming points ($135.00 final total).
+
+![Loyalty fallback](docs/screenshots/05-loyalty-fallback.png)
+
+**Full calculation output:** A separate run returned 4,000 points redeemed, a 10% Gold tier discount, a $99.00 final total, and 349 remaining points. The screenshot alone does not prove successful Code Interpreter execution.
+
+![Full loyalty calculation output](docs/screenshots/05a-loyalty-full-calculation.png)
+
+### Browser
+![Live page title](docs/screenshots/06-browser-tool.png)
+
+For test limitations, see [Test Evidence Guide](docs/TEST_EVIDENCE.md).
 
 ---
 
