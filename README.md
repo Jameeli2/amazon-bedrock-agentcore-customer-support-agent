@@ -199,33 +199,33 @@ knowledge-base information.
 
 The screenshots below show test responses from the Udacity AWS lab. The published portfolio code uses environment variables and has not been independently redeployed with those changes. Backend orders and refunds are simulated.
 
-### Order tracking
-![Order tracking output](screenshots/01-order-tracking.png)
+### Order Tracking
+![Order tracking output](Screenshots/01-order-tracking.png)
 
-### Refund processing (simulation)
-![Refund processing output](screenshots/02-refund-processing.png)
+### Refund Processing (Simulation)
+![Refund processing output](Screenshots/02-refund-processing.png)
 
-### Knowledge Base retrieval
-![Platinum tier retrieval](screenshots/03-knowledge-base-rag.png)
+### Knowledge Base Retrieval
+![Platinum tier retrieval](Screenshots/03-knowledge-base-rag.png)
 
-### Cross-session memory
-![Memory introduction](screenshots/04a-memory-session-a.png)
-![Memory recall](screenshots/04b-memory-session-b-recall.png)
+### Cross-Session Memory
+![Memory introduction](Screenshots/04a-memory-session-a.png)
 
-### Loyalty discount calculation
+![Memory recall](Screenshots/04b-memory-session-b-recall.png)
 
-**Fallback result:** Code Interpreter output parsing failed in one run; the agent applied the Gold 10% tier discount without redeeming points ($135.00 final total).
+### Loyalty Discount Calculation
 
-![Loyalty fallback](screenshots/05-loyalty-fallback.png)
+**Fallback result:** Code Interpreter output parsing failed in one run. The agent applied the Gold 10% tier discount without redeeming points ($135.00 final total).
 
-**Full calculation output:** A separate run returned 4,000 points redeemed, a 10% Gold tier discount, a $99.00 final total, and 349 remaining points. The screenshot alone does not prove successful Code Interpreter execution.
+![Loyalty fallback](Screenshots/05-loyalty-fallback.png)
 
-![Full loyalty calculation output](screenshots/05a-loyalty-full-calculation.png)
+**Full calculation output:** A separate run returned 4,000 points redeemed, a 10% Gold tier discount, a $99.00 final total, and 349 remaining points.
 
-### Browser
-![Live page title](screenshots/06-browser-tool.png)
+![Full loyalty calculation](Screenshots/05a-loyalty-full-calculation.png)
 
-For test limitations, see [Test Evidence Guide](docs/TEST_EVIDENCE.md).
+### Browser Tool
+
+![Browser tool result](Screenshots/06-browser-tool.png).
 
 ---
 
